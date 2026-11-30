@@ -1,262 +1,194 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="100%" role="img" aria-label="Animated UFO beaming up a shield above a planet, week of 2026-11-23">
-  <!-- week of 2026-11-23 · built-in generator · palette: deep ocean · cargo: shield · terrain: crystals -->
-  <defs>
-    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#010812"/><stop offset=".6" stop-color="#06223a"/><stop offset="1" stop-color="#0b3352"/>
-    </linearGradient>
-    <radialGradient id="neb1" cx=".22" cy=".35" r=".45"><stop offset="0" stop-color="#00b4d8" stop-opacity=".35"/><stop offset="1" stop-color="#00b4d8" stop-opacity="0"/></radialGradient>
-    <radialGradient id="neb2" cx=".85" cy=".2" r=".35"><stop offset="0" stop-color="#7b2cff" stop-opacity=".22"/><stop offset="1" stop-color="#7b2cff" stop-opacity="0"/></radialGradient>
-    <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#90f1ff" stop-opacity=".85"/><stop offset="1" stop-color="#90f1ff" stop-opacity="0"/>
-    </linearGradient>
-    <radialGradient id="dome" cx=".4" cy=".3" r=".8"><stop offset="0" stop-color="#e6fffa"/><stop offset=".45" stop-color="#77f2ea" stop-opacity=".8"/><stop offset="1" stop-color="#336675" stop-opacity=".9"/></radialGradient>
-    <linearGradient id="hull" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d9dde8"/><stop offset=".5" stop-color="#8a90a8"/><stop offset="1" stop-color="#3a3f55"/></linearGradient>
-    <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#234763"/><stop offset="1" stop-color="#01060e"/></linearGradient>
-    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-    <!-- soft edges: backdrop fades to transparent so it blends into GitHub's page colour (dark or light) -->
-    <linearGradient id="fxg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#000"/><stop offset=".12" stop-color="#fff"/><stop offset=".88" stop-color="#fff"/><stop offset="1" stop-color="#000"/></linearGradient>
-    <linearGradient id="fyg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#000"/><stop offset=".2" stop-color="#fff"/><stop offset=".8" stop-color="#fff"/><stop offset="1" stop-color="#000"/></linearGradient>
-    <mask id="fx" maskUnits="userSpaceOnUse" x="0" y="0" width="1200" height="420"><rect width="1200" height="420" fill="url(#fxg)"/></mask>
-    <mask id="fy" maskUnits="userSpaceOnUse" x="0" y="0" width="1200" height="420"><rect width="1200" height="420" fill="url(#fyg)"/></mask>
-  </defs>
-  <style>
-    .tw { fill:#fff; animation: tw ease-in-out infinite alternate; }
-    @keyframes tw { from { opacity:.15 } to { opacity:1 } }
-    .ufo { animation: bob 4s ease-in-out infinite; }
-    @keyframes bob { 0%,100% { transform: translate(860px,118px) rotate(-3deg) } 50% { transform: translate(860px,132px) rotate(3deg) } }
-    .lt { fill:#90f1ff; animation: blink 1.26s steps(1) infinite; }
-    @keyframes blink { 0% { fill:#90f1ff } 33% { fill:#ffb347 } 66% { fill:#c77dff } }
-    .beam { animation: pulse 2.4s ease-in-out infinite; transform-origin: 860px 150px; }
-    @keyframes pulse { 0%,100% { opacity:.55; transform: scaleX(.92) } 50% { opacity:.95; transform: scaleX(1.05) } }
-    .pt { fill:#d3f9ff; animation: rise linear infinite; }
-    @keyframes rise { from { transform: translateY(210px); opacity:0 } 15% { opacity:1 } to { transform: translateY(0); opacity:0 } }
-    .cargo { animation: lift 6s ease-in-out infinite; }
-    @keyframes lift { 0%,10% { transform: translate(860px,352px) rotate(0) } 55% { transform: translate(860px,215px) rotate(200deg) } 60%,100% { transform: translate(860px,190px) rotate(360deg) scale(0); } }
-    .shoot { animation: shoot 7s linear infinite; }
-    @keyframes shoot { 0%,86% { transform: translate(0,0); opacity:0 } 88% { opacity:1 } 100% { transform: translate(-520px,260px); opacity:0 } }
-    .orbit { animation: orbit linear infinite; }
-    @keyframes orbit { to { transform: rotate(360deg) } }
-    .led { animation: cur 0.9s steps(1) infinite; }
-    .glowpulse { animation: gp 3s ease-in-out infinite alternate; }
-    @keyframes gp { from { opacity:.3 } to { opacity:.8 } }
-    .title { font: 800 64px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill:#f4f0ff; letter-spacing:4px; }
-    .sub { font: 600 22px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill:#90f1ff; letter-spacing:3px; }
-    .term { font: 500 18px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill:#a9c5ff; }
-    .cursor { fill:#90f1ff; animation: cur 1s steps(1) infinite; }
-    @keyframes cur { 50% { opacity:0 } }
-    .glitch { animation: glitch 6s infinite; }
-    @keyframes glitch { 0%,92%,100% { transform:none } 93% { transform: translate(3px,-1px) skewX(8deg) } 95% { transform: translate(-3px,1px) } 97% { transform: none } }
-    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
-  </style>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="100%" role="img" aria-label="A flying saucer over a moonlit desert beams up a cow with a padlock bell, a software bug in a glass jar and a golden key">
+<!-- concept: Over a violet moonlit desert of mesas and saguaros, a teal-lit flying saucer abducts a cow wearing a padlock bell, a squirming software bug sealed in a containment jar and a golden key, catching bugs before they ever reach prod. -->
+<defs>
+<style>
+.tw{animation:tw 3.2s ease-in-out infinite}
+.tw.b{animation-duration:4.4s;animation-delay:-1.3s}
+.tw.c{animation-duration:2.6s;animation-delay:-2.1s}
+.tw.d{animation-duration:5.1s;animation-delay:-.7s}
+@keyframes tw{0%,100%{opacity:.25}50%{opacity:1}}
+.hover{animation:hover 5s ease-in-out infinite}
+@keyframes hover{0%,100%{transform:translate(0,0)}50%{transform:translate(0,-9px)}}
+.beam{animation:beam 2.8s ease-in-out infinite}
+@keyframes beam{0%,100%{opacity:.55}50%{opacity:.9}}
+.lt{animation:lt 1.2s steps(1) infinite}
+@keyframes lt{0%{fill:#5ef2d6}50%{fill:#ff5fa8}}
+.l2{animation-delay:-.2s}.l3{animation-delay:-.4s}.l4{animation-delay:-.6s}.l5{animation-delay:-.8s}.l6{animation-delay:-1s}
+.rise{transform-box:fill-box;transform-origin:center;animation:rise 9s ease-in-out infinite}
+.r2{animation-delay:-3s}.r3{animation-delay:-6s}
+@keyframes rise{0%{transform:translate(0,70px) rotate(-8deg);opacity:0}12%{opacity:1}50%{transform:translate(0,-25px) rotate(7deg)}88%{opacity:1}100%{transform:translate(0,-120px) rotate(-6deg) scale(.7);opacity:0}}
+.wig{transform-box:fill-box;transform-origin:center;animation:wig .5s ease-in-out infinite alternate}
+@keyframes wig{from{transform:rotate(-12deg)}to{transform:rotate(12deg)}}
+.shoot{stroke-dasharray:90 900;animation:shoot 7s linear infinite}
+@keyframes shoot{0%{stroke-dashoffset:90;opacity:0}4%{opacity:1}14%{stroke-dashoffset:-520;opacity:0}100%{stroke-dashoffset:-520;opacity:0}}
+.blink{animation:blink 2s steps(1) infinite}
+@keyframes blink{0%,60%{opacity:1}61%,100%{opacity:0}}
+.cursor{animation:cur 1.1s steps(1) infinite}
+@keyframes cur{0%{opacity:1}50%{opacity:0}}
+@media (prefers-reduced-motion: reduce){*{animation:none !important;}}
+</style>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#070316"/>
+<stop offset=".55" stop-color="#1c0b35"/>
+<stop offset=".8" stop-color="#3d1748"/>
+<stop offset="1" stop-color="#5a2346"/>
+</linearGradient>
+<linearGradient id="ground" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#2a1230"/>
+<stop offset="1" stop-color="#0c0614"/>
+</linearGradient>
+<linearGradient id="mesaFar" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#3a1a4a"/>
+<stop offset="1" stop-color="#26113a"/>
+</linearGradient>
+<linearGradient id="mesaNear" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#1f0d2c"/>
+<stop offset="1" stop-color="#140a1f"/>
+</linearGradient>
+<linearGradient id="fadeX" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#fff" stop-opacity="0"/>
+<stop offset=".12" stop-color="#fff" stop-opacity="1"/>
+<stop offset=".88" stop-color="#fff" stop-opacity="1"/>
+<stop offset="1" stop-color="#fff" stop-opacity="0"/>
+</linearGradient>
+<linearGradient id="fadeY" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#fff" stop-opacity="0"/>
+<stop offset=".2" stop-color="#fff" stop-opacity="1"/>
+<stop offset=".8" stop-color="#fff" stop-opacity="1"/>
+<stop offset="1" stop-color="#fff" stop-opacity="0"/>
+</linearGradient>
+<mask id="mx" maskUnits="userSpaceOnUse" x="0" y="0" width="1200" height="420"><rect width="1200" height="420" fill="url(#fadeX)"/></mask>
+<mask id="my" maskUnits="userSpaceOnUse" x="0" y="0" width="1200" height="420"><rect width="1200" height="420" fill="url(#fadeY)"/></mask>
+<radialGradient id="moonGlow"><stop offset="0" stop-color="#ffe9c7" stop-opacity=".55"/><stop offset="1" stop-color="#ffe9c7" stop-opacity="0"/></radialGradient>
+<radialGradient id="moon" cx=".4" cy=".35"><stop offset="0" stop-color="#fff6e3"/><stop offset="1" stop-color="#e8c9a0"/></radialGradient>
+<linearGradient id="beamG" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#7fffe6" stop-opacity=".85"/>
+<stop offset=".7" stop-color="#5ef2d6" stop-opacity=".35"/>
+<stop offset="1" stop-color="#5ef2d6" stop-opacity=".12"/>
+</linearGradient>
+<radialGradient id="pool"><stop offset="0" stop-color="#7fffe6" stop-opacity=".7"/><stop offset="1" stop-color="#5ef2d6" stop-opacity="0"/></radialGradient>
+<linearGradient id="hull" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#e9ecf5"/>
+<stop offset=".45" stop-color="#9aa3bd"/>
+<stop offset="1" stop-color="#454b66"/>
+</linearGradient>
+<linearGradient id="hullBot" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#5a6180"/>
+<stop offset="1" stop-color="#2a2e45"/>
+</linearGradient>
+<radialGradient id="dome" cx=".4" cy=".3"><stop offset="0" stop-color="#d6fff7" stop-opacity=".95"/><stop offset=".5" stop-color="#5ef2d6" stop-opacity=".55"/><stop offset="1" stop-color="#1b6f78" stop-opacity=".7"/></radialGradient>
+<linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe58a"/><stop offset="1" stop-color="#d89a1c"/></linearGradient>
+<linearGradient id="glass" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#bff" stop-opacity=".35"/><stop offset=".3" stop-color="#fff" stop-opacity=".12"/><stop offset="1" stop-color="#bff" stop-opacity=".3"/></linearGradient>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="14"/></filter>
+<filter id="tglow" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
 
-  <g mask="url(#fy)"><g mask="url(#fx)">
-  <rect width="1200" height="420" fill="url(#sky)"/>
-  <rect width="1200" height="420" fill="url(#neb1)"/>
-  <rect width="1200" height="420" fill="url(#neb2)"/>
-  <g>
-    <circle cx="1027.9" cy="230.2" r="1.2" class="tw" style="animation-duration:2.7s;animation-delay:-0.8s"/>
-    <circle cx="132.0" cy="159.6" r="1.0" class="tw" style="animation-duration:4.6s;animation-delay:-0.7s"/>
-    <circle cx="588.0" cy="255.0" r="0.6" class="tw" style="animation-duration:4.3s;animation-delay:-2.5s"/>
-    <circle cx="489.0" cy="217.1" r="0.8" class="tw" style="animation-duration:4.0s;animation-delay:-1.5s"/>
-    <circle cx="148.4" cy="224.2" r="0.6" class="tw" style="animation-duration:2.8s;animation-delay:-1.8s"/>
-    <circle cx="141.8" cy="237.4" r="0.8" class="tw" style="animation-duration:4.5s;animation-delay:-2.1s"/>
-    <circle cx="86.9" cy="155.5" r="1.0" class="tw" style="animation-duration:3.0s;animation-delay:-1.6s"/>
-    <circle cx="357.3" cy="37.7" r="1.0" class="tw" style="animation-duration:4.6s;animation-delay:-3.6s"/>
-    <circle cx="1142.3" cy="7.4" r="1.6" class="tw" style="animation-duration:2.7s;animation-delay:-3.1s"/>
-    <circle cx="495.5" cy="22.0" r="0.6" class="tw" style="animation-duration:3.1s;animation-delay:-0.7s"/>
-    <circle cx="235.5" cy="202.5" r="1.0" class="tw" style="animation-duration:4.5s;animation-delay:-4.6s"/>
-    <circle cx="995.7" cy="243.8" r="0.8" class="tw" style="animation-duration:4.1s;animation-delay:-3.8s"/>
-    <circle cx="12.5" cy="114.7" r="1.6" class="tw" style="animation-duration:2.1s;animation-delay:-4.5s"/>
-    <circle cx="301.3" cy="157.2" r="0.6" class="tw" style="animation-duration:4.3s;animation-delay:-2.3s"/>
-    <circle cx="317.8" cy="198.0" r="0.6" class="tw" style="animation-duration:4.3s;animation-delay:-3.4s"/>
-    <circle cx="6.8" cy="121.1" r="0.6" class="tw" style="animation-duration:3.5s;animation-delay:-2.5s"/>
-    <circle cx="931.2" cy="170.4" r="0.6" class="tw" style="animation-duration:4.1s;animation-delay:-0.2s"/>
-    <circle cx="70.7" cy="312.2" r="1.6" class="tw" style="animation-duration:3.1s;animation-delay:-1.4s"/>
-    <circle cx="1124.6" cy="117.8" r="1.0" class="tw" style="animation-duration:4.5s;animation-delay:-1.9s"/>
-    <circle cx="868.4" cy="243.2" r="1.0" class="tw" style="animation-duration:2.8s;animation-delay:-4.2s"/>
-    <circle cx="976.6" cy="172.0" r="1.6" class="tw" style="animation-duration:2.3s;animation-delay:-3.3s"/>
-    <circle cx="826.8" cy="150.3" r="0.8" class="tw" style="animation-duration:4.7s;animation-delay:-0.6s"/>
-    <circle cx="502.9" cy="193.0" r="1.2" class="tw" style="animation-duration:3.8s;animation-delay:-0.4s"/>
-    <circle cx="1041.9" cy="190.3" r="0.8" class="tw" style="animation-duration:4.8s;animation-delay:-2.2s"/>
-    <circle cx="271.6" cy="100.7" r="1.6" class="tw" style="animation-duration:2.7s;animation-delay:-0.9s"/>
-    <circle cx="453.9" cy="279.2" r="0.6" class="tw" style="animation-duration:3.4s;animation-delay:-2.4s"/>
-    <circle cx="921.5" cy="108.7" r="1.6" class="tw" style="animation-duration:4.5s;animation-delay:-1.4s"/>
-    <circle cx="1159.4" cy="71.3" r="0.6" class="tw" style="animation-duration:4.8s;animation-delay:-3.2s"/>
-    <circle cx="821.5" cy="250.0" r="1.2" class="tw" style="animation-duration:4.8s;animation-delay:-0.8s"/>
-    <circle cx="45.2" cy="167.9" r="0.6" class="tw" style="animation-duration:2.4s;animation-delay:-2.0s"/>
-    <circle cx="73.4" cy="22.9" r="1.6" class="tw" style="animation-duration:2.4s;animation-delay:-4.1s"/>
-    <circle cx="967.1" cy="93.0" r="1.0" class="tw" style="animation-duration:2.3s;animation-delay:-0.7s"/>
-    <circle cx="756.8" cy="110.3" r="1.6" class="tw" style="animation-duration:3.7s;animation-delay:-0.9s"/>
-    <circle cx="225.1" cy="66.7" r="1.6" class="tw" style="animation-duration:2.0s;animation-delay:-4.9s"/>
-    <circle cx="1150.8" cy="289.9" r="0.8" class="tw" style="animation-duration:2.7s;animation-delay:-3.6s"/>
-    <circle cx="592.2" cy="138.7" r="0.8" class="tw" style="animation-duration:4.7s;animation-delay:-0.7s"/>
-    <circle cx="354.7" cy="9.9" r="1.2" class="tw" style="animation-duration:4.0s;animation-delay:-3.5s"/>
-    <circle cx="728.1" cy="18.6" r="0.8" class="tw" style="animation-duration:4.6s;animation-delay:-0.2s"/>
-    <circle cx="564.6" cy="249.2" r="0.8" class="tw" style="animation-duration:4.3s;animation-delay:-0.8s"/>
-    <circle cx="684.5" cy="106.0" r="0.8" class="tw" style="animation-duration:2.1s;animation-delay:-0.6s"/>
-    <circle cx="490.2" cy="64.7" r="1.2" class="tw" style="animation-duration:2.2s;animation-delay:-2.0s"/>
-    <circle cx="508.2" cy="24.7" r="0.8" class="tw" style="animation-duration:5.0s;animation-delay:-2.0s"/>
-    <circle cx="657.4" cy="147.0" r="1.2" class="tw" style="animation-duration:2.1s;animation-delay:-0.5s"/>
-    <circle cx="243.1" cy="60.5" r="1.6" class="tw" style="animation-duration:3.8s;animation-delay:-1.0s"/>
-    <circle cx="301.7" cy="174.8" r="0.6" class="tw" style="animation-duration:4.5s;animation-delay:-4.3s"/>
-    <circle cx="1079.0" cy="3.2" r="0.8" class="tw" style="animation-duration:3.7s;animation-delay:-4.9s"/>
-    <circle cx="142.1" cy="89.6" r="1.6" class="tw" style="animation-duration:2.3s;animation-delay:-1.9s"/>
-    <circle cx="608.1" cy="165.1" r="1.0" class="tw" style="animation-duration:4.1s;animation-delay:-1.3s"/>
-    <circle cx="671.2" cy="37.8" r="0.6" class="tw" style="animation-duration:2.7s;animation-delay:-4.3s"/>
-    <circle cx="1144.2" cy="48.5" r="1.6" class="tw" style="animation-duration:2.1s;animation-delay:-0.8s"/>
-    <circle cx="415.2" cy="194.4" r="1.6" class="tw" style="animation-duration:4.5s;animation-delay:-0.8s"/>
-    <circle cx="664.1" cy="195.0" r="1.0" class="tw" style="animation-duration:4.6s;animation-delay:-2.8s"/>
-    <circle cx="509.9" cy="51.6" r="1.0" class="tw" style="animation-duration:3.5s;animation-delay:-1.0s"/>
-    <circle cx="901.9" cy="268.9" r="1.0" class="tw" style="animation-duration:2.6s;animation-delay:-4.1s"/>
-    <circle cx="1037.1" cy="232.3" r="1.6" class="tw" style="animation-duration:4.2s;animation-delay:-4.1s"/>
-    <circle cx="714.5" cy="116.8" r="0.6" class="tw" style="animation-duration:4.3s;animation-delay:-3.6s"/>
-    <circle cx="808.7" cy="229.7" r="1.0" class="tw" style="animation-duration:4.4s;animation-delay:-0.8s"/>
-    <circle cx="132.8" cy="97.0" r="1.2" class="tw" style="animation-duration:4.6s;animation-delay:-4.9s"/>
-    <circle cx="325.6" cy="114.4" r="1.0" class="tw" style="animation-duration:4.6s;animation-delay:-2.0s"/>
-    <circle cx="506.9" cy="18.8" r="1.6" class="tw" style="animation-duration:2.5s;animation-delay:-1.1s"/>
-    <circle cx="1111.7" cy="307.5" r="1.6" class="tw" style="animation-duration:2.5s;animation-delay:-4.3s"/>
-    <circle cx="721.0" cy="76.9" r="1.0" class="tw" style="animation-duration:2.0s;animation-delay:-4.3s"/>
-    <circle cx="838.6" cy="150.9" r="1.0" class="tw" style="animation-duration:2.1s;animation-delay:-1.9s"/>
-    <circle cx="978.3" cy="44.4" r="0.8" class="tw" style="animation-duration:3.0s;animation-delay:-1.5s"/>
-    <circle cx="177.1" cy="316.0" r="1.2" class="tw" style="animation-duration:4.9s;animation-delay:-4.4s"/>
-    <circle cx="718.1" cy="283.5" r="0.6" class="tw" style="animation-duration:3.8s;animation-delay:-3.9s"/>
-    <circle cx="270.5" cy="219.1" r="1.6" class="tw" style="animation-duration:4.1s;animation-delay:-1.6s"/>
-    <circle cx="550.3" cy="261.7" r="1.2" class="tw" style="animation-duration:3.2s;animation-delay:-0.5s"/>
-    <circle cx="280.6" cy="148.6" r="0.8" class="tw" style="animation-duration:4.7s;animation-delay:-4.0s"/>
-    <circle cx="906.4" cy="292.8" r="1.2" class="tw" style="animation-duration:2.6s;animation-delay:-0.7s"/>
-    <circle cx="97.3" cy="298.8" r="1.2" class="tw" style="animation-duration:3.5s;animation-delay:-3.1s"/>
-    <circle cx="400.3" cy="133.4" r="0.8" class="tw" style="animation-duration:2.0s;animation-delay:-4.2s"/>
-    <circle cx="63.1" cy="200.0" r="1.2" class="tw" style="animation-duration:4.2s;animation-delay:-4.9s"/>
-    <circle cx="950.5" cy="167.3" r="0.8" class="tw" style="animation-duration:3.7s;animation-delay:-1.4s"/>
-    <circle cx="1167.6" cy="224.2" r="1.0" class="tw" style="animation-duration:2.4s;animation-delay:-0.7s"/>
-    <circle cx="64.2" cy="126.1" r="1.0" class="tw" style="animation-duration:2.2s;animation-delay:-0.1s"/>
-    <circle cx="1065.6" cy="270.0" r="1.2" class="tw" style="animation-duration:3.0s;animation-delay:-3.2s"/>
-    <circle cx="1111.5" cy="176.0" r="1.6" class="tw" style="animation-duration:3.7s;animation-delay:-1.6s"/>
-    <circle cx="252.8" cy="276.9" r="1.0" class="tw" style="animation-duration:2.0s;animation-delay:-2.6s"/>
-    <circle cx="171.9" cy="287.1" r="0.6" class="tw" style="animation-duration:3.5s;animation-delay:-3.6s"/>
-    <circle cx="220.5" cy="76.0" r="0.6" class="tw" style="animation-duration:2.3s;animation-delay:-4.5s"/>
-    <circle cx="237.0" cy="323.2" r="1.2" class="tw" style="animation-duration:4.1s;animation-delay:-3.1s"/>
-    <circle cx="532.3" cy="62.1" r="1.2" class="tw" style="animation-duration:2.7s;animation-delay:-2.2s"/>
-    <circle cx="716.2" cy="79.7" r="1.6" class="tw" style="animation-duration:3.6s;animation-delay:-1.9s"/>
-    <circle cx="780.0" cy="243.9" r="1.6" class="tw" style="animation-duration:4.0s;animation-delay:-1.3s"/>
-    <circle cx="1139.7" cy="117.0" r="1.2" class="tw" style="animation-duration:3.6s;animation-delay:-1.0s"/>
-    <circle cx="350.6" cy="139.3" r="1.2" class="tw" style="animation-duration:3.9s;animation-delay:-5.0s"/>
-    <circle cx="299.9" cy="223.5" r="1.0" class="tw" style="animation-duration:2.3s;animation-delay:-1.5s"/>
-    <circle cx="236.8" cy="276.7" r="0.6" class="tw" style="animation-duration:4.5s;animation-delay:-2.5s"/>
-    <circle cx="62.6" cy="282.6" r="1.2" class="tw" style="animation-duration:2.9s;animation-delay:-1.3s"/>
-    <circle cx="1035.8" cy="76.7" r="0.8" class="tw" style="animation-duration:2.1s;animation-delay:-3.2s"/>
-    <circle cx="540.5" cy="55.3" r="1.2" class="tw" style="animation-duration:3.0s;animation-delay:-3.5s"/>
-    <circle cx="421.6" cy="315.9" r="1.2" class="tw" style="animation-duration:2.2s;animation-delay:-3.9s"/>
-    <circle cx="736.2" cy="82.8" r="0.8" class="tw" style="animation-duration:3.1s;animation-delay:-0.9s"/>
-    <circle cx="298.7" cy="175.9" r="1.2" class="tw" style="animation-duration:4.1s;animation-delay:-0.2s"/>
-    <circle cx="844.5" cy="29.2" r="1.6" class="tw" style="animation-duration:2.2s;animation-delay:-3.7s"/>
-    <circle cx="649.4" cy="236.9" r="1.6" class="tw" style="animation-duration:3.1s;animation-delay:-1.1s"/>
-    <circle cx="614.2" cy="92.6" r="0.6" class="tw" style="animation-duration:5.0s;animation-delay:-0.7s"/>
-    <circle cx="536.2" cy="273.6" r="1.6" class="tw" style="animation-duration:3.9s;animation-delay:-4.4s"/>
-    <circle cx="311.9" cy="10.7" r="1.6" class="tw" style="animation-duration:4.6s;animation-delay:-3.4s"/>
-    <circle cx="41.0" cy="78.0" r="1.6" class="tw" style="animation-duration:3.2s;animation-delay:-3.0s"/>
-    <circle cx="874.6" cy="236.8" r="1.6" class="tw" style="animation-duration:4.3s;animation-delay:-3.3s"/>
-    <circle cx="888.1" cy="283.2" r="1.2" class="tw" style="animation-duration:4.1s;animation-delay:-4.1s"/>
-    <circle cx="643.2" cy="210.2" r="0.8" class="tw" style="animation-duration:3.2s;animation-delay:-0.2s"/>
-    <circle cx="516.9" cy="224.8" r="0.6" class="tw" style="animation-duration:4.3s;animation-delay:-4.9s"/>
-    <circle cx="585.4" cy="266.0" r="0.6" class="tw" style="animation-duration:4.6s;animation-delay:-1.8s"/>
-    <circle cx="18.3" cy="53.3" r="1.6" class="tw" style="animation-duration:2.5s;animation-delay:-1.7s"/>
-    <circle cx="738.2" cy="295.9" r="0.6" class="tw" style="animation-duration:4.1s;animation-delay:-4.4s"/>
-    <circle cx="188.0" cy="304.0" r="1.0" class="tw" style="animation-duration:4.8s;animation-delay:-4.3s"/>
-    <circle cx="179.3" cy="203.6" r="1.2" class="tw" style="animation-duration:2.9s;animation-delay:-4.6s"/>
-    <circle cx="419.6" cy="195.0" r="0.8" class="tw" style="animation-duration:2.3s;animation-delay:-3.1s"/>
-    <circle cx="382.6" cy="62.6" r="1.0" class="tw" style="animation-duration:4.4s;animation-delay:-0.5s"/>
-    <circle cx="776.9" cy="154.6" r="1.6" class="tw" style="animation-duration:3.9s;animation-delay:-1.3s"/>
-    <circle cx="293.1" cy="94.9" r="1.6" class="tw" style="animation-duration:3.6s;animation-delay:-4.5s"/>
-    <circle cx="897.2" cy="119.8" r="0.8" class="tw" style="animation-duration:2.5s;animation-delay:-2.3s"/>
-    <circle cx="953.7" cy="239.7" r="1.2" class="tw" style="animation-duration:3.1s;animation-delay:-3.3s"/>
-    <circle cx="158.1" cy="247.1" r="0.8" class="tw" style="animation-duration:4.1s;animation-delay:-1.4s"/>
-    <circle cx="901.0" cy="203.6" r="1.2" class="tw" style="animation-duration:4.3s;animation-delay:-4.7s"/>
-    <circle cx="638.7" cy="37.2" r="0.8" class="tw" style="animation-duration:2.7s;animation-delay:-4.1s"/>
-    <circle cx="116.9" cy="157.7" r="0.6" class="tw" style="animation-duration:3.7s;animation-delay:-2.4s"/>
-    <circle cx="356.3" cy="87.4" r="0.8" class="tw" style="animation-duration:2.3s;animation-delay:-1.1s"/>
-    <circle cx="132.4" cy="307.4" r="1.6" class="tw" style="animation-duration:3.9s;animation-delay:-4.5s"/>
-    <circle cx="534.0" cy="30.0" r="1.2" class="tw" style="animation-duration:4.5s;animation-delay:-2.4s"/>
-    <circle cx="755.8" cy="270.3" r="0.6" class="tw" style="animation-duration:4.5s;animation-delay:-2.9s"/>
-    <circle cx="19.1" cy="97.4" r="1.0" class="tw" style="animation-duration:4.8s;animation-delay:-3.6s"/>
-    <circle cx="37.0" cy="106.6" r="1.2" class="tw" style="animation-duration:2.2s;animation-delay:-0.3s"/>
-    <circle cx="240.1" cy="26.9" r="1.0" class="tw" style="animation-duration:4.0s;animation-delay:-0.1s"/>
-    <circle cx="703.1" cy="14.3" r="0.8" class="tw" style="animation-duration:3.4s;animation-delay:-4.1s"/>
-    <circle cx="266.7" cy="289.1" r="1.6" class="tw" style="animation-duration:2.9s;animation-delay:-2.1s"/>
-    <circle cx="430.6" cy="51.5" r="1.0" class="tw" style="animation-duration:4.3s;animation-delay:-2.7s"/>
-    <circle cx="98.9" cy="136.0" r="0.6" class="tw" style="animation-duration:4.8s;animation-delay:-0.2s"/>
-    <circle cx="384.1" cy="159.8" r="0.6" class="tw" style="animation-duration:3.3s;animation-delay:-4.3s"/>
-    <circle cx="521.7" cy="158.4" r="0.8" class="tw" style="animation-duration:3.5s;animation-delay:-0.8s"/>
-    <circle cx="82.8" cy="53.9" r="0.8" class="tw" style="animation-duration:4.2s;animation-delay:-0.2s"/>
-    <circle cx="300.3" cy="113.4" r="1.0" class="tw" style="animation-duration:2.1s;animation-delay:-1.9s"/>
-    <circle cx="568.2" cy="153.3" r="0.6" class="tw" style="animation-duration:2.2s;animation-delay:-4.9s"/>
-    <circle cx="477.6" cy="191.9" r="1.6" class="tw" style="animation-duration:2.2s;animation-delay:-0.4s"/>
-    <circle cx="117.2" cy="121.0" r="1.0" class="tw" style="animation-duration:4.9s;animation-delay:-1.4s"/>
-    <circle cx="696.4" cy="245.2" r="1.0" class="tw" style="animation-duration:2.2s;animation-delay:-2.3s"/>
-    <circle cx="718.2" cy="201.4" r="1.2" class="tw" style="animation-duration:4.6s;animation-delay:-2.3s"/>
-  </g>
-  </g></g>
-  <g class="shoot"><line x1="1150" y1="20" x2="1215" y2="-12" stroke="#fff" stroke-width="2" stroke-linecap="round" opacity=".9"/></g>
+<!-- backdrop, faded at all edges -->
+<g mask="url(#mx)"><g mask="url(#my)">
+<rect width="1200" height="420" fill="url(#sky)"/>
+<circle cx="1080" cy="78" r="80" fill="url(#moonGlow)"/>
+<circle cx="1080" cy="78" r="30" fill="url(#moon)"/>
+<circle cx="1070" cy="70" r="5" fill="#d9b88e" opacity=".5"/>
+<circle cx="1092" cy="88" r="7" fill="#d9b88e" opacity=".4"/>
+<circle cx="1085" cy="64" r="3" fill="#d9b88e" opacity=".5"/>
+<g fill="#fff">
+<circle class="tw" cx="80" cy="40" r="1.4"/><circle class="tw b" cx="160" cy="92" r="1"/><circle class="tw c" cx="240" cy="30" r="1.6"/>
+<circle class="tw d" cx="330" cy="70" r="1"/><circle class="tw" cx="410" cy="24" r="1.2"/><circle class="tw b" cx="500" cy="60" r="1.5"/>
+<circle class="tw c" cx="580" cy="34" r="1"/><circle class="tw d" cx="660" cy="96" r="1.3"/><circle class="tw" cx="720" cy="28" r="1.7"/>
+<circle class="tw b" cx="790" cy="62" r="1"/><circle class="tw c" cx="860" cy="22" r="1.2"/><circle class="tw d" cx="960" cy="40" r="1.5"/>
+<circle class="tw" cx="1010" cy="140" r="1"/><circle class="tw b" cx="1150" cy="150" r="1.3"/><circle class="tw c" cx="1140" cy="30" r="1"/>
+<circle class="tw d" cx="700" cy="170" r="1.1"/><circle class="tw" cx="760" cy="210" r="1"/><circle class="tw b" cx="1160" cy="220" r="1.2"/>
+<circle class="tw c" cx="120" cy="240" r="1"/><circle class="tw d" cx="640" cy="240" r="1.3"/><circle class="tw" cx="1060" cy="200" r="1"/>
+<circle class="tw b" cx="300" cy="250" r="1"/><circle class="tw c" cx="560" cy="250" r="1.1"/><circle class="tw d" cx="40" cy="160" r="1.2"/>
+<circle class="tw" cx="1190" cy="100" r="1"/><circle class="tw b" cx="920" cy="70" r="1"/><circle class="tw c" cx="650" cy="50" r="1.1"/>
+</g>
+<line class="shoot" x1="1150" y1="20" x2="680" y2="150" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+<path d="M0 300 L60 300 L80 268 L190 268 L210 300 L420 300 L440 280 L470 262 L560 262 L585 300 L720 298 L740 250 L850 250 L872 298 L1010 296 L1030 272 L1120 272 L1140 298 L1200 300 L1200 340 L0 340Z" fill="url(#mesaFar)"/>
+<path d="M0 318 L130 318 L150 290 L250 290 L268 318 L620 320 L640 300 L700 300 L716 322 L1100 320 L1120 294 L1180 294 L1200 320 L1200 350 L0 350Z" fill="url(#mesaNear)"/>
+<rect y="330" width="1200" height="90" fill="url(#ground)"/>
+<ellipse cx="900" cy="372" rx="170" ry="22" fill="url(#pool)" class="beam"/>
+<!-- saguaros -->
+<g fill="#120818">
+<path d="M672 372 V300 q0-10 9-10 q9 0 9 10 V372Z M672 336 h-14 q-8 0-8-8 V312 q0-6 5-6 q5 0 5 6 v14 h12Z M690 326 h12 V306 q0-6 5-6 q5 0 5 6 v18 q0 8-8 8 h-14Z"/>
+<path d="M1110 378 V318 q0-8 7-8 q7 0 7 8 V378Z M1110 346 h-10 q-6 0-6-6 V328 q0-5 4-5 q4 0 4 5 v10 h8Z M1124 338 h9 V322 q0-5 4-5 q4 0 4 5 v14 q0 6-6 6 h-11Z"/>
+</g>
+<!-- little server rack on the ground -->
+<g transform="translate(760 340)">
+<rect width="34" height="40" rx="3" fill="#1e1530" stroke="#4b3a6a"/>
+<rect x="4" y="5" width="26" height="6" rx="1" fill="#2c2147"/><rect x="4" y="15" width="26" height="6" rx="1" fill="#2c2147"/><rect x="4" y="25" width="26" height="6" rx="1" fill="#2c2147"/>
+<circle class="blink" cx="26" cy="8" r="1.6" fill="#5ef2d6"/><circle cx="26" cy="18" r="1.6" fill="#ff5fa8"/><circle class="blink" cx="26" cy="28" r="1.6" fill="#5ef2d6" style="animation-delay:-1s"/>
+</g>
+</g></g>
 
-  <!-- planet -->
-  <g transform="translate(1085,70)"><circle r="26" fill="#ffb347" opacity=".85"/></g>
+<!-- tractor beam -->
+<g class="beam">
+<polygon points="855,150 945,150 1030,372 770,372" fill="url(#beamG)"/>
+</g>
+<g fill="none" stroke="#bffff3" stroke-width="1.5">
+<ellipse cx="900" cy="360" rx="120" ry="10" opacity="0"><animate attributeName="cy" values="365;160" dur="3s" repeatCount="indefinite"/><animate attributeName="rx" values="125;48" dur="3s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.7;0" dur="3s" repeatCount="indefinite"/></ellipse>
+<ellipse cx="900" cy="360" rx="120" ry="10" opacity="0"><animate attributeName="cy" values="365;160" dur="3s" begin="-1s" repeatCount="indefinite"/><animate attributeName="rx" values="125;48" dur="3s" begin="-1s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.7;0" dur="3s" begin="-1s" repeatCount="indefinite"/></ellipse>
+<ellipse cx="900" cy="360" rx="120" ry="10" opacity="0"><animate attributeName="cy" values="365;160" dur="3s" begin="-2s" repeatCount="indefinite"/><animate attributeName="rx" values="125;48" dur="3s" begin="-2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.7;0" dur="3s" begin="-2s" repeatCount="indefinite"/></ellipse>
+</g>
 
-  <!-- tractor beam -->
-  <polygon class="beam" points="828,150 892,150 960,372 760,372" fill="url(#beam)"/>
-  <g transform="translate(860,160)">
-      <circle cx="-1" cy="0" r="2.5" class="pt" style="animation-delay:-2.93s;animation-duration:3.4s"/>
-      <circle cx="22" cy="0" r="1.5" class="pt" style="animation-delay:-2.08s;animation-duration:3.2s"/>
-      <circle cx="-17" cy="0" r="2" class="pt" style="animation-delay:-2.46s;animation-duration:2.3s"/>
-      <circle cx="-20" cy="0" r="2.5" class="pt" style="animation-delay:-2.46s;animation-duration:3.0s"/>
-      <circle cx="19" cy="0" r="2.5" class="pt" style="animation-delay:-0.98s;animation-duration:3.5s"/>
-      <circle cx="3" cy="0" r="2" class="pt" style="animation-delay:-1.59s;animation-duration:3.2s"/>
-      <circle cx="19" cy="0" r="2.5" class="pt" style="animation-delay:-1.18s;animation-duration:3.5s"/>
-      <circle cx="30" cy="0" r="2" class="pt" style="animation-delay:-2.12s;animation-duration:2.6s"/>
-      <circle cx="29" cy="0" r="2.5" class="pt" style="animation-delay:-0.60s;animation-duration:2.4s"/>
-      <circle cx="-26" cy="0" r="2" class="pt" style="animation-delay:-0.08s;animation-duration:2.7s"/>
-      <circle cx="-8" cy="0" r="1.5" class="pt" style="animation-delay:-2.75s;animation-duration:2.8s"/>
-      <circle cx="-14" cy="0" r="1.5" class="pt" style="animation-delay:-0.86s;animation-duration:2.5s"/>
-      <circle cx="37" cy="0" r="2" class="pt" style="animation-delay:-1.79s;animation-duration:2.3s"/>
-      <circle cx="15" cy="0" r="2" class="pt" style="animation-delay:-1.41s;animation-duration:2.5s"/>
-      <circle cx="-20" cy="0" r="2.5" class="pt" style="animation-delay:-1.33s;animation-duration:2.8s"/>
-      <circle cx="-7" cy="0" r="1.5" class="pt" style="animation-delay:-0.65s;animation-duration:2.6s"/>
-      <circle cx="10" cy="0" r="1.5" class="pt" style="animation-delay:-1.82s;animation-duration:3.1s"/>
-      <circle cx="-5" cy="0" r="1.5" class="pt" style="animation-delay:-1.64s;animation-duration:3.3s"/>
-  </g>
+<!-- cargo: cow with padlock bell -->
+<g transform="translate(900 290)"><g class="rise">
+<g stroke="#2a1d33" stroke-width="2">
+<rect x="-26" y="10" width="7" height="20" rx="3" fill="#f4eef2"/><rect x="-10" y="10" width="7" height="20" rx="3" fill="#f4eef2"/>
+<rect x="8" y="10" width="7" height="20" rx="3" fill="#f4eef2"/><rect x="22" y="10" width="7" height="20" rx="3" fill="#f4eef2"/>
+<ellipse cx="0" cy="0" rx="36" ry="20" fill="#f4eef2"/>
+<path d="M-12 -18 q10 6 4 16 q-10 4 -14 -6 q2 -8 10 -10Z" fill="#2a1d33"/>
+<path d="M14 2 q8 -4 12 4 q-2 8 -10 6 q-6 -4 -2 -10Z" fill="#2a1d33"/>
+<path d="M36 -4 q6 4 0 8" fill="none"/>
+<ellipse cx="-42" cy="-10" rx="15" ry="13" fill="#f4eef2"/>
+<ellipse cx="-50" cy="-4" rx="9" ry="7" fill="#f7a8c8"/>
+<path d="M-48 -22 l-4 -8 M-36 -22 l4 -8" fill="none"/>
+</g>
+<circle cx="-46" cy="-14" r="2" fill="#2a1d33"/><circle cx="-38" cy="-14" r="2" fill="#2a1d33"/>
+<path d="M-34 2 q-6 6 -2 10" stroke="#2a1d33" stroke-width="2" fill="none"/>
+<g transform="translate(-34 12)"><path d="M-4 0 v-4 a4 4 0 0 1 8 0 v4" fill="none" stroke="#d89a1c" stroke-width="2"/><rect x="-6" y="0" width="12" height="10" rx="2" fill="url(#gold)"/><circle cx="0" cy="5" r="1.5" fill="#5a3b00"/></g>
+</g></g>
 
-  <!-- abducted cargo -->
-  <g class="cargo"><g filter="url(#glow)"><path d="M0 -18 l15 6 v8 c0 10 -7 17 -15 21 c-8 -4 -15 -11 -15 -21 v-8 z" fill="#90f1ff"/><path d="M-7 0 l5 5 l9 -10" stroke="#01060d" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+<!-- cargo: bug in containment jar -->
+<g transform="translate(860 220)"><g class="rise r2">
+<rect x="-16" y="-24" width="32" height="44" rx="8" fill="url(#glass)" stroke="#bffff3" stroke-width="1.5"/>
+<rect x="-18" y="-30" width="36" height="8" rx="2" fill="#ff5fa8"/>
+<g class="wig"><g stroke="#2a1d33" stroke-width="1.5"><path d="M-8 -4 l-5 -3 M-8 2 l-5 0 M-8 8 l-5 3 M8 -4 l5 -3 M8 2 l5 0 M8 8 l5 3"/><path d="M-3 -10 l-3 -5 M3 -10 l3 -5"/></g>
+<ellipse cx="0" cy="2" rx="8" ry="11" fill="#e33b5d" stroke="#2a1d33" stroke-width="1.5"/><line x1="0" y1="-8" x2="0" y2="13" stroke="#2a1d33" stroke-width="1.2"/>
+<circle cx="-3" cy="0" r="1.6" fill="#2a1d33"/><circle cx="3" cy="6" r="1.6" fill="#2a1d33"/><circle cx="0" cy="-8" r="3.5" fill="#2a1d33"/></g>
+</g></g>
 
-  <!-- UFO -->
-  <g class="ufo">
-    <ellipse cx="0" cy="-22" rx="46" ry="38" fill="url(#dome)"/>
-    <path d="M-18 -40 q10 -14 26 -10" stroke="#fff" stroke-width="4" stroke-linecap="round" fill="none" opacity=".8"/>
-    <ellipse cx="0" cy="2" rx="118" ry="26" fill="url(#hull)"/>
-    <ellipse cx="0" cy="-4" rx="118" ry="12" fill="#eef1f7" opacity=".35"/>
-    <ellipse cx="0" cy="22" rx="42" ry="8" fill="#90f1ff" filter="url(#glow)"/>
-    <g filter="url(#glow)">
-      <circle cx="-96" cy="2" r="5" class="lt" style="animation-delay:0.00s"/>
-      <circle cx="-64" cy="2" r="5" class="lt" style="animation-delay:0.18s"/>
-      <circle cx="-32" cy="2" r="5" class="lt" style="animation-delay:0.36s"/>
-      <circle cx="0" cy="2" r="5" class="lt" style="animation-delay:0.54s"/>
-      <circle cx="32" cy="2" r="5" class="lt" style="animation-delay:0.72s"/>
-      <circle cx="64" cy="2" r="5" class="lt" style="animation-delay:0.90s"/>
-      <circle cx="96" cy="2" r="5" class="lt" style="animation-delay:1.08s"/>
-    </g>
-  </g>
+<!-- cargo: golden key -->
+<g transform="translate(945 250)"><g class="rise r3" filter="url(#glow)">
+<circle cx="-14" cy="0" r="9" fill="none" stroke="url(#gold)" stroke-width="5"/>
+<rect x="-5" y="-2.5" width="30" height="5" rx="2" fill="url(#gold)"/>
+<rect x="16" y="2" width="4" height="7" fill="url(#gold)"/><rect x="22" y="2" width="3" height="5" fill="url(#gold)"/>
+</g></g>
 
-  <!-- planet surface -->
-  <g mask="url(#fy)"><g mask="url(#fx)">
-  <path d="M0 364 Q0 364 60 359 Q120 353 180 361 Q240 368 300 360 Q360 352 420 352 Q480 352 540 356 Q600 360 660 356 Q720 352 780 359 Q840 366 900 362 Q960 358 1020 357 Q1080 356 1140 351 T1200 347 V420 H0 Z" fill="url(#ground)"/><path d="M127 372 l9 -18 l9 18 z" fill="#90f1ff" opacity=".55" class="glowpulse" style="animation-delay:-2.2s"/><path d="M602 372 l6 -35 l6 35 z" fill="#90f1ff" opacity=".55" class="glowpulse" style="animation-delay:-1.0s"/><path d="M76 372 l8 -19 l8 19 z" fill="#90f1ff" opacity=".55" class="glowpulse" style="animation-delay:-0.3s"/><path d="M135 372 l8 -38 l8 38 z" fill="#90f1ff" opacity=".55" class="glowpulse" style="animation-delay:-2.9s"/><path d="M270 372 l6 -34 l6 34 z" fill="#90f1ff" opacity=".55" class="glowpulse" style="animation-delay:-2.3s"/><path d="M1030 372 l8 -29 l8 29 z" fill="#90f1ff" opacity=".55" class="glowpulse" style="animation-delay:-0.5s"/><path d="M1076 372 l9 -31 l9 31 z" fill="#90f1ff" opacity=".55" class="glowpulse" style="animation-delay:-0.2s"/><path d="M1062 372 l8 -36 l8 36 z" fill="#90f1ff" opacity=".55" class="glowpulse" style="animation-delay:-1.5s"/><path d="M0 385 Q0 385 90 383 Q180 382 270 386 Q360 389 450 387 Q540 384 630 387 Q720 390 810 391 Q900 392 990 390 Q1080 387 1170 386 T1260 386 V420 H0 Z" fill="#01060e"/>
-  </g></g>
-  <ellipse cx="860" cy="372" rx="100" ry="10" fill="#90f1ff" opacity=".25" class="beam"/>
+<!-- UFO -->
+<g transform="translate(900 118)"><g class="hover">
+<ellipse cx="0" cy="28" rx="90" ry="18" fill="#5ef2d6" opacity=".35" filter="url(#soft)"/>
+<path d="M-48 -4 a48 40 0 0 1 96 0Z" fill="url(#dome)" stroke="#bffff3" stroke-width="1.5"/>
+<path d="M-28 -18 a30 24 0 0 1 22 -14" stroke="#fff" stroke-width="3" fill="none" opacity=".7" stroke-linecap="round"/>
+<g transform="translate(0 -14)">
+<ellipse cx="0" cy="0" rx="10" ry="12" fill="#8ee88a"/>
+<ellipse cx="-4" cy="-2" rx="3" ry="4" fill="#120818"/><ellipse cx="4" cy="-2" rx="3" ry="4" fill="#120818"/>
+<line x1="0" y1="-12" x2="0" y2="-20" stroke="#8ee88a" stroke-width="2"/><circle class="blink" cx="0" cy="-21" r="2.5" fill="#ff5fa8"/>
+</g>
+<ellipse cx="0" cy="10" rx="122" ry="24" fill="url(#hullBot)"/>
+<ellipse cx="0" cy="2" rx="122" ry="22" fill="url(#hull)"/>
+<ellipse cx="0" cy="-2" rx="100" ry="10" fill="none" stroke="#fff" stroke-opacity=".5"/>
+<ellipse cx="0" cy="24" rx="40" ry="8" fill="#bffff3" filter="url(#glow)"/>
+<g filter="url(#glow)">
+<circle class="lt" cx="-96" cy="8" r="5"/><circle class="lt l2" cx="-62" cy="15" r="5"/><circle class="lt l3" cx="-22" cy="19" r="5"/>
+<circle class="lt l4" cx="22" cy="19" r="5"/><circle class="lt l5" cx="62" cy="15" r="5"/><circle class="lt l6" cx="96" cy="8" r="5"/>
+</g>
+</g></g>
 
-  <!-- text -->
-  <g transform="translate(64,150)">
-    <g class="glitch"><text class="title">PAUL DAWSON</text></g>
-    <text y="46" class="sub">BLACKLANE PLATFORM SECURITY</text>
-    <clipPath id="typeclip"><rect x="0" y="80" height="30" width="0"><animate attributeName="width" dur="6s" repeatCount="indefinite" calcMode="discrete" values="0.0;10.8;21.7;32.5;43.4;54.2;65.1;76.0;86.8;97.6;108.5;119.3;130.2;141.0;151.9;162.8;173.6;184.4;195.3;206.2;217.0;227.8;238.7;249.5;260.4;271.2;282.1;292.9;303.8;314.6;325.5;336.3;347.2;358.1;368.9;368.9" keyTimes="0.0000;0.0176;0.0353;0.0529;0.0706;0.0882;0.1059;0.1235;0.1412;0.1588;0.1765;0.1941;0.2118;0.2294;0.2471;0.2647;0.2824;0.3000;0.3176;0.3353;0.3529;0.3706;0.3882;0.4059;0.4235;0.4412;0.4588;0.4765;0.4941;0.5118;0.5294;0.5471;0.5647;0.5824;0.6000;1"/></rect></clipPath>
-    <text y="100" class="term" clip-path="url(#typeclip)">&gt; probing for public S3 buckets...</text>
-    <rect x="0" y="104" width="11" height="3" class="cursor"><animate attributeName="x" dur="6s" repeatCount="indefinite" calcMode="discrete" values="0.0;10.8;21.7;32.5;43.4;54.2;65.1;76.0;86.8;97.6;108.5;119.3;130.2;141.0;151.9;162.8;173.6;184.4;195.3;206.2;217.0;227.8;238.7;249.5;260.4;271.2;282.1;292.9;303.8;314.6;325.5;336.3;347.2;358.1;368.9;368.9" keyTimes="0.0000;0.0176;0.0353;0.0529;0.0706;0.0882;0.1059;0.1235;0.1412;0.1588;0.1765;0.1941;0.2118;0.2294;0.2471;0.2647;0.2824;0.3000;0.3176;0.3353;0.3529;0.3706;0.3882;0.4059;0.4235;0.4412;0.4588;0.4765;0.4941;0.5118;0.5294;0.5471;0.5647;0.5824;0.6000;1"/></rect>
-  </g>
+<!-- text -->
+<g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+<text x="64" y="150" font-size="64" font-weight="700" letter-spacing="4" fill="#f3ecff" filter="url(#tglow)">PAUL DAWSON</text>
+<text x="64" y="196" font-size="22" letter-spacing="2" fill="#5ef2d6">BLACKLANE PLATFORM SECURITY</text>
+<text x="64" y="236" font-size="18" fill="#c9a8e8">&gt; abducting bugs before they reach prod<tspan class="cursor" fill="#ff5fa8">_</tspan></text>
+</g>
 </svg>

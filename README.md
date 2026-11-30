@@ -3,13 +3,9 @@
 </p>
 
 <!-- wisdom:start -->
-### 🧠 Words of wisdom · week of 23 Nov 2026
+### 🧠 Words of wisdom · week of 30 Nov 2026
 
-- **Monday:** An S3 bucket policy with `Principal: *` and no `aws:PrincipalOrgID` condition is a public bucket with extra steps; scope it to your org, not your optimism.
-- **Tuesday:** A container image tagged `latest` is a rumor, not a release; deploy by digest and verify the signature at admission, or you're running whatever the registry says today.
-- **Wednesday:** Break-glass access that nobody has tested is just a locked door during the fire; drill the emergency role quarterly and alert loudly every time it's used.
-- **Thursday:** A namespace without a default-deny `NetworkPolicy` is a flat network wearing YAML; deny everything first, then allow only the traffic you can explain.
-- **Friday:** A lockfile you don't commit is a dependency tree you don't own; run `npm ci`, not `npm install`, so CI builds what you reviewed, not what shipped overnight.
+- **Monday:** An admission webhook with `failurePolicy: Ignore` is a security control that quits the moment it's inconvenient; fail closed, then make it highly available.
 <!-- wisdom:end -->
 
 ### 👽 Equipment on board
@@ -32,7 +28,7 @@
 
 <table>
 <tr><th>Month</th><th colspan="5">Mondays · click a date to see that week's UFO and words of wisdom</th></tr>
-<tr><td><b>Nov 2026</b></td><td align="center"><a href="https://github.com/pauldawson-blacklane/pauldawson-blacklane/blob/ufo-2026-11-09/README.md">9</a></td><td align="center"><a href="https://github.com/pauldawson-blacklane/pauldawson-blacklane/blob/ufo-2026-11-16/README.md">16</a></td><td align="center"><a href="https://github.com/pauldawson-blacklane/pauldawson-blacklane/blob/ufo-2026-11-23/README.md">🛸 <b>23</b></a></td><td></td><td></td></tr>
+<tr><td><b>Nov 2026</b></td><td align="center"><a href="https://github.com/pauldawson-blacklane/pauldawson-blacklane/blob/ufo-2026-11-09/README.md">9</a></td><td align="center"><a href="https://github.com/pauldawson-blacklane/pauldawson-blacklane/blob/ufo-2026-11-16/README.md">16</a></td><td align="center"><a href="https://github.com/pauldawson-blacklane/pauldawson-blacklane/blob/ufo-2026-11-23/README.md">23</a></td><td align="center"><a href="https://github.com/pauldawson-blacklane/pauldawson-blacklane/blob/ufo-2026-11-30/README.md">🛸 <b>30</b></a></td><td></td></tr>
 </table>
 <!-- calendar:end -->
 
