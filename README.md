@@ -7,6 +7,7 @@
 
 - **Monday:** An admission webhook with `failurePolicy: Ignore` is a security control that quits the moment it's inconvenient; fail closed, then make it highly available.
 - **Tuesday:** Deleting a leaked secret in the next commit hides it from reviewers, not attackers; git never forgets, so revoke first and rewrite history second.
+- **Wednesday:** A wildcard `Action: "*"` in an IAM policy isn't least privilege deferred, it's admin granted; start from Access Analyzer's observed actions, not from convenience.
 <!-- wisdom:end -->
 
 ### 👽 Equipment on board
