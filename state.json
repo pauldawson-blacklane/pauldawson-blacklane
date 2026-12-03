@@ -34,6 +34,7 @@
       "banner": "Claude: Over a violet moonlit desert of mesas and saguaros, a teal-lit flying saucer abducts a cow wearing a padlock bell, a squirming software bug sealed in a containment jar and a golden key, catching bugs ",
       "wisdom": {
         "Mon": "An admission webhook with `failurePolicy: Ignore` is a security control that quits the moment it's inconvenient; fail closed, then make it highly available.",
+        "Thu": "A GitHub token with `contents: write` on every repo is a supply-chain attack waiting for a typo; set `permissions:` per workflow and default to read-only.",
         "Tue": "Deleting a leaked secret in the next commit hides it from reviewers, not attackers; git never forgets, so revoke first and rewrite history second.",
         "Wed": "A wildcard `Action: \"*\"` in an IAM policy isn't least privilege deferred, it's admin granted; start from Access Analyzer's observed actions, not from convenience."
       }
