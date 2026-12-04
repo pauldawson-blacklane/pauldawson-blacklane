@@ -9,6 +9,7 @@
 - **Tuesday:** Deleting a leaked secret in the next commit hides it from reviewers, not attackers; git never forgets, so revoke first and rewrite history second.
 - **Wednesday:** A wildcard `Action: "*"` in an IAM policy isn't least privilege deferred, it's admin granted; start from Access Analyzer's observed actions, not from convenience.
 - **Thursday:** A GitHub token with `contents: write` on every repo is a supply-chain attack waiting for a typo; set `permissions:` per workflow and default to read-only.
+- **Friday:** A container running as root with a writable filesystem is a foothold with a toolbox; set `runAsNonRoot` and `readOnlyRootFilesystem` and make attackers pack light.
 <!-- wisdom:end -->
 
 ### 👽 Equipment on board
