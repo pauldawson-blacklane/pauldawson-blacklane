@@ -39,6 +39,13 @@
         "Tue": "Deleting a leaked secret in the next commit hides it from reviewers, not attackers; git never forgets, so revoke first and rewrite history second.",
         "Wed": "A wildcard `Action: \"*\"` in an IAM policy isn't least privilege deferred, it's admin granted; start from Access Analyzer's observed actions, not from convenience."
       }
+    },
+    "2026-12-07": {
+      "banner": "Claude: On a cratered moon beneath a rising Earth, an amber-lit flying saucer piloted by a tiny green alien beams up a padlocked shipping container, a security shield and a JWT token from beside a glowing lun",
+      "wisdom": {
+        "Mon": "A CNAME pointing at a deprovisioned cloud resource is a subdomain up for grabs; delete the DNS record before the resource, never after.",
+        "Tue": "Branch protection that exempts admins guards `main` from everyone except the accounts attackers phish first; enforce it for administrators too."
+      }
     }
   }
 }

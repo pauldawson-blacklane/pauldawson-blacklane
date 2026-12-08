@@ -3,13 +3,10 @@
 </p>
 
 <!-- wisdom:start -->
-### 🧠 Words of wisdom · week of 30 Nov 2026
+### 🧠 Words of wisdom · week of 7 Dec 2026
 
-- **Monday:** An admission webhook with `failurePolicy: Ignore` is a security control that quits the moment it's inconvenient; fail closed, then make it highly available.
-- **Tuesday:** Deleting a leaked secret in the next commit hides it from reviewers, not attackers; git never forgets, so revoke first and rewrite history second.
-- **Wednesday:** A wildcard `Action: "*"` in an IAM policy isn't least privilege deferred, it's admin granted; start from Access Analyzer's observed actions, not from convenience.
-- **Thursday:** A GitHub token with `contents: write` on every repo is a supply-chain attack waiting for a typo; set `permissions:` per workflow and default to read-only.
-- **Friday:** A container running as root with a writable filesystem is a foothold with a toolbox; set `runAsNonRoot` and `readOnlyRootFilesystem` and make attackers pack light.
+- **Monday:** A CNAME pointing at a deprovisioned cloud resource is a subdomain up for grabs; delete the DNS record before the resource, never after.
+- **Tuesday:** Branch protection that exempts admins guards `main` from everyone except the accounts attackers phish first; enforce it for administrators too.
 <!-- wisdom:end -->
 
 ### 👽 Equipment on board
@@ -32,7 +29,8 @@
 
 <table>
 <tr><th>Month</th><th colspan="5">Mondays · click a date to see that week's UFO and words of wisdom</th></tr>
-<tr><td><b>Nov 2026</b></td><td align="center"><a href="https://github.com/pauldawson-blacklane/pauldawson-blacklane/blob/ufo-2026-11-09/README.md">9</a></td><td align="center"><a href="https://github.com/pauldawson-blacklane/pauldawson-blacklane/blob/ufo-2026-11-16/README.md">16</a></td><td align="center"><a href="https://github.com/pauldawson-blacklane/pauldawson-blacklane/blob/ufo-2026-11-23/README.md">23</a></td><td align="center"><a href="https://github.com/pauldawson-blacklane/pauldawson-blacklane/blob/ufo-2026-11-30/README.md">🛸 <b>30</b></a></td><td></td></tr>
+<tr><td><b>Dec 2026</b></td><td align="center"><a href="https://github.com/pauldawson-blacklane/pauldawson-blacklane/blob/ufo-2026-12-07/README.md">🛸 <b>7</b></a></td><td></td><td></td><td></td><td></td></tr>
+<tr><td><b>Nov 2026</b></td><td align="center"><a href="https://github.com/pauldawson-blacklane/pauldawson-blacklane/blob/ufo-2026-11-09/README.md">9</a></td><td align="center"><a href="https://github.com/pauldawson-blacklane/pauldawson-blacklane/blob/ufo-2026-11-16/README.md">16</a></td><td align="center"><a href="https://github.com/pauldawson-blacklane/pauldawson-blacklane/blob/ufo-2026-11-23/README.md">23</a></td><td align="center"><a href="https://github.com/pauldawson-blacklane/pauldawson-blacklane/blob/ufo-2026-11-30/README.md">30</a></td><td></td></tr>
 </table>
 <!-- calendar:end -->
 
