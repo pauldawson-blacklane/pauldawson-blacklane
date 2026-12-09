@@ -44,7 +44,8 @@
       "banner": "Claude: On a cratered moon beneath a rising Earth, an amber-lit flying saucer piloted by a tiny green alien beams up a padlocked shipping container, a security shield and a JWT token from beside a glowing lun",
       "wisdom": {
         "Mon": "A CNAME pointing at a deprovisioned cloud resource is a subdomain up for grabs; delete the DNS record before the resource, never after.",
-        "Tue": "Branch protection that exempts admins guards `main` from everyone except the accounts attackers phish first; enforce it for administrators too."
+        "Tue": "Branch protection that exempts admins guards `main` from everyone except the accounts attackers phish first; enforce it for administrators too.",
+        "Wed": "Base64 is an encoding, not encryption; a Kubernetes `Secret` sits readable in etcd until you turn on KMS envelope encryption and treat backups as secrets too."
       }
     }
   }

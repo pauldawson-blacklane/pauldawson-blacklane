@@ -7,6 +7,7 @@
 
 - **Monday:** A CNAME pointing at a deprovisioned cloud resource is a subdomain up for grabs; delete the DNS record before the resource, never after.
 - **Tuesday:** Branch protection that exempts admins guards `main` from everyone except the accounts attackers phish first; enforce it for administrators too.
+- **Wednesday:** Base64 is an encoding, not encryption; a Kubernetes `Secret` sits readable in etcd until you turn on KMS envelope encryption and treat backups as secrets too.
 <!-- wisdom:end -->
 
 ### 👽 Equipment on board
