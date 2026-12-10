@@ -8,6 +8,7 @@
 - **Monday:** A CNAME pointing at a deprovisioned cloud resource is a subdomain up for grabs; delete the DNS record before the resource, never after.
 - **Tuesday:** Branch protection that exempts admins guards `main` from everyone except the accounts attackers phish first; enforce it for administrators too.
 - **Wednesday:** Base64 is an encoding, not encryption; a Kubernetes `Secret` sits readable in etcd until you turn on KMS envelope encryption and treat backups as secrets too.
+- **Thursday:** A self-hosted runner that isn't ephemeral remembers every job it ran; register with `--ephemeral` or the next workflow inherits the last attacker's leftovers.
 <!-- wisdom:end -->
 
 ### 👽 Equipment on board
