@@ -9,6 +9,7 @@
 - **Tuesday:** Branch protection that exempts admins guards `main` from everyone except the accounts attackers phish first; enforce it for administrators too.
 - **Wednesday:** Base64 is an encoding, not encryption; a Kubernetes `Secret` sits readable in etcd until you turn on KMS envelope encryption and treat backups as secrets too.
 - **Thursday:** A self-hosted runner that isn't ephemeral remembers every job it ran; register with `--ephemeral` or the next workflow inherits the last attacker's leftovers.
+- **Friday:** A CODEOWNERS file that doesn't cover `.github/workflows/` lets anyone rewrite the pipeline that ships to prod; own the files that own your deploys.
 <!-- wisdom:end -->
 
 ### 👽 Equipment on board
