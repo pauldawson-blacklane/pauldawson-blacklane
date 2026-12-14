@@ -49,6 +49,12 @@
         "Tue": "Branch protection that exempts admins guards `main` from everyone except the accounts attackers phish first; enforce it for administrators too.",
         "Wed": "Base64 is an encoding, not encryption; a Kubernetes `Secret` sits readable in etcd until you turn on KMS envelope encryption and treat backups as secrets too."
       }
+    },
+    "2026-12-14": {
+      "banner": "Claude: Above a neon cyberpunk skyline, a flying saucer hovers over a rooftop server farm and tractor-beams a santa-hatted rubber duck, a padlock and a golden key out of an open secrets crate while a rooftop ",
+      "wisdom": {
+        "Mon": "A security group open to `0.0.0.0/0` on port 22 is an invitation, not a firewall rule; close it and use SSM Session Manager so there's no door left to knock on."
+      }
     }
   }
 }
