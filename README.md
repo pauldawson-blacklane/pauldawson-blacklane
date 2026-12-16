@@ -7,6 +7,7 @@
 
 - **Monday:** A security group open to `0.0.0.0/0` on port 22 is an invitation, not a firewall rule; close it and use SSM Session Manager so there's no door left to knock on.
 - **Tuesday:** A `Dockerfile` that copies `.env` into a layer ships your secrets to everyone who can pull; use `--mount=type=secret` and keep credentials out of image history.
+- **Wednesday:** A `terraform plan` nobody reads is a rubber stamp with syntax highlighting; gate applies on policy-as-code so the review happens even when the human skims.
 <!-- wisdom:end -->
 
 ### 👽 Equipment on board
