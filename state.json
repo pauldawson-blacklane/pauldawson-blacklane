@@ -59,6 +59,12 @@
         "Tue": "A `Dockerfile` that copies `.env` into a layer ships your secrets to everyone who can pull; use `--mount=type=secret` and keep credentials out of image history.",
         "Wed": "A `terraform plan` nobody reads is a rubber stamp with syntax highlighting; gate applies on policy-as-code so the review happens even when the human skims."
       }
+    },
+    "2026-12-21": {
+      "banner": "Claude: On the longest night of the year, a flying saucer strung with holiday lights hovers over a frosty floating asteroid island with a tiny server shed, a twinkling pine and a waving astronaut, beaming a p",
+      "wisdom": {
+        "Mon": "Most pods never call the Kubernetes API yet still get a token; set `automountServiceAccountToken: false` and stop issuing keys nobody asked for."
+      }
     }
   }
 }
