@@ -6,6 +6,7 @@
 ### 🧠 Words of wisdom · week of 21 Dec 2026
 
 - **Monday:** Most pods never call the Kubernetes API yet still get a token; set `automountServiceAccountToken: false` and stop issuing keys nobody asked for.
+- **Tuesday:** A change freeze stops your deploys, not your attackers; make sure on-call can still ship an emergency patch without a vacationing approver.
 <!-- wisdom:end -->
 
 ### 👽 Equipment on board
