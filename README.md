@@ -7,6 +7,7 @@
 
 - **Monday:** Most pods never call the Kubernetes API yet still get a token; set `automountServiceAccountToken: false` and stop issuing keys nobody asked for.
 - **Tuesday:** A change freeze stops your deploys, not your attackers; make sure on-call can still ship an emergency patch without a vacationing approver.
+- **Wednesday:** GuardDuty in one region is a smoke detector in one room; enable it org-wide and deny unused regions by SCP, because cryptominers love the ones you never open.
 <!-- wisdom:end -->
 
 ### 👽 Equipment on board

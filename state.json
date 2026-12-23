@@ -64,7 +64,8 @@
       "banner": "Claude: On the longest night of the year, a flying saucer strung with holiday lights hovers over a frosty floating asteroid island with a tiny server shed, a twinkling pine and a waving astronaut, beaming a p",
       "wisdom": {
         "Mon": "Most pods never call the Kubernetes API yet still get a token; set `automountServiceAccountToken: false` and stop issuing keys nobody asked for.",
-        "Tue": "A change freeze stops your deploys, not your attackers; make sure on-call can still ship an emergency patch without a vacationing approver."
+        "Tue": "A change freeze stops your deploys, not your attackers; make sure on-call can still ship an emergency patch without a vacationing approver.",
+        "Wed": "GuardDuty in one region is a smoke detector in one room; enable it org-wide and deny unused regions by SCP, because cryptominers love the ones you never open."
       }
     }
   }
