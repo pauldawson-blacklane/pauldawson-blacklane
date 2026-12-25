@@ -9,6 +9,7 @@
 - **Tuesday:** A change freeze stops your deploys, not your attackers; make sure on-call can still ship an emergency patch without a vacationing approver.
 - **Wednesday:** GuardDuty in one region is a smoke detector in one room; enable it org-wide and deny unused regions by SCP, because cryptominers love the ones you never open.
 - **Thursday:** A backup your prod role can delete is just ransomware's second target; copy it to a separate account with Vault Lock and prove the restore before you need it.
+- **Friday:** A shared CI cache is a shared trust boundary; never let untrusted PR builds write what your release job restores, or you'll sign someone else's gift.
 <!-- wisdom:end -->
 
 ### 👽 Equipment on board
