@@ -69,6 +69,12 @@
         "Tue": "A change freeze stops your deploys, not your attackers; make sure on-call can still ship an emergency patch without a vacationing approver.",
         "Wed": "GuardDuty in one region is a smoke detector in one room; enable it org-wide and deny unused regions by SCP, because cryptominers love the ones you never open."
       }
+    },
+    "2026-12-28": {
+      "banner": "built-in generator: deep space, code, crystals",
+      "wisdom": {
+        "Mon": "A KMS key policy that grants `kms:*` to every role is a lock with the key taped to the door; split key admins from key users and alert on `ScheduleKeyDeletion`."
+      }
     }
   }
 }

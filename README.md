@@ -3,13 +3,9 @@
 </p>
 
 <!-- wisdom:start -->
-### 🧠 Words of wisdom · week of 21 Dec 2026
+### 🧠 Words of wisdom · week of 28 Dec 2026
 
-- **Monday:** Most pods never call the Kubernetes API yet still get a token; set `automountServiceAccountToken: false` and stop issuing keys nobody asked for.
-- **Tuesday:** A change freeze stops your deploys, not your attackers; make sure on-call can still ship an emergency patch without a vacationing approver.
-- **Wednesday:** GuardDuty in one region is a smoke detector in one room; enable it org-wide and deny unused regions by SCP, because cryptominers love the ones you never open.
-- **Thursday:** A backup your prod role can delete is just ransomware's second target; copy it to a separate account with Vault Lock and prove the restore before you need it.
-- **Friday:** A shared CI cache is a shared trust boundary; never let untrusted PR builds write what your release job restores, or you'll sign someone else's gift.
+- **Monday:** A KMS key policy that grants `kms:*` to every role is a lock with the key taped to the door; split key admins from key users and alert on `ScheduleKeyDeletion`.
 <!-- wisdom:end -->
 
 ### 👽 Equipment on board
@@ -32,7 +28,7 @@
 
 <table>
 <tr><th>Month</th><th colspan="5">Mondays · click a date to see that week's UFO and words of wisdom</th></tr>
-<tr><td><b>Dec 2026</b></td><td align="center"><a href="https://github.com/pauldawson-blacklane/pauldawson-blacklane/blob/ufo-2026-12-07/README.md">7</a></td><td align="center"><a href="https://github.com/pauldawson-blacklane/pauldawson-blacklane/blob/ufo-2026-12-14/README.md">14</a></td><td align="center"><a href="https://github.com/pauldawson-blacklane/pauldawson-blacklane/blob/ufo-2026-12-21/README.md">🛸 <b>21</b></a></td><td></td><td></td></tr>
+<tr><td><b>Dec 2026</b></td><td align="center"><a href="https://github.com/pauldawson-blacklane/pauldawson-blacklane/blob/ufo-2026-12-07/README.md">7</a></td><td align="center"><a href="https://github.com/pauldawson-blacklane/pauldawson-blacklane/blob/ufo-2026-12-14/README.md">14</a></td><td align="center"><a href="https://github.com/pauldawson-blacklane/pauldawson-blacklane/blob/ufo-2026-12-21/README.md">21</a></td><td align="center"><a href="https://github.com/pauldawson-blacklane/pauldawson-blacklane/blob/ufo-2026-12-28/README.md">🛸 <b>28</b></a></td><td></td></tr>
 <tr><td><b>Nov 2026</b></td><td align="center"><a href="https://github.com/pauldawson-blacklane/pauldawson-blacklane/blob/ufo-2026-11-09/README.md">9</a></td><td align="center"><a href="https://github.com/pauldawson-blacklane/pauldawson-blacklane/blob/ufo-2026-11-16/README.md">16</a></td><td align="center"><a href="https://github.com/pauldawson-blacklane/pauldawson-blacklane/blob/ufo-2026-11-23/README.md">23</a></td><td align="center"><a href="https://github.com/pauldawson-blacklane/pauldawson-blacklane/blob/ufo-2026-11-30/README.md">30</a></td><td></td></tr>
 </table>
 <!-- calendar:end -->
