@@ -6,6 +6,7 @@
 ### 🧠 Words of wisdom · week of 28 Dec 2026
 
 - **Monday:** A KMS key policy that grants `kms:*` to every role is a lock with the key taped to the door; split key admins from key users and alert on `ScheduleKeyDeletion`.
+- **Tuesday:** Interpolating `${{ github.event.issue.title }}` in a `run:` step lets strangers type into your shell; pass it through `env:` and quote the variable.
 <!-- wisdom:end -->
 
 ### 👽 Equipment on board
