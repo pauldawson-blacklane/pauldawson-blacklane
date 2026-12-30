@@ -7,6 +7,7 @@
 
 - **Monday:** A KMS key policy that grants `kms:*` to every role is a lock with the key taped to the door; split key admins from key users and alert on `ScheduleKeyDeletion`.
 - **Tuesday:** Interpolating `${{ github.event.issue.title }}` in a `run:` step lets strangers type into your shell; pass it through `env:` and quote the variable.
+- **Wednesday:** Severity set by whoever shouts loudest isn't triage; write the criteria down in peacetime, so 3 a.m. you only has to read, not negotiate.
 <!-- wisdom:end -->
 
 ### 👽 Equipment on board

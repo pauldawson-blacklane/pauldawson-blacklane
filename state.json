@@ -74,7 +74,8 @@
       "banner": "built-in generator: deep space, code, crystals",
       "wisdom": {
         "Mon": "A KMS key policy that grants `kms:*` to every role is a lock with the key taped to the door; split key admins from key users and alert on `ScheduleKeyDeletion`.",
-        "Tue": "Interpolating `${{ github.event.issue.title }}` in a `run:` step lets strangers type into your shell; pass it through `env:` and quote the variable."
+        "Tue": "Interpolating `${{ github.event.issue.title }}` in a `run:` step lets strangers type into your shell; pass it through `env:` and quote the variable.",
+        "Wed": "Severity set by whoever shouts loudest isn't triage; write the criteria down in peacetime, so 3 a.m. you only has to read, not negotiate."
       }
     }
   }
