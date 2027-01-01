@@ -9,6 +9,7 @@
 - **Tuesday:** Interpolating `${{ github.event.issue.title }}` in a `run:` step lets strangers type into your shell; pass it through `env:` and quote the variable.
 - **Wednesday:** Severity set by whoever shouts loudest isn't triage; write the criteria down in peacetime, so 3 a.m. you only has to read, not negotiate.
 - **Thursday:** Year-end resolution worth keeping: the AWS root user gets hardware MFA, no access keys, and an alarm on every login; everything else is negotiable.
+- **Friday:** A new year is a fine time to run `aws iam generate-credential-report`; every access key older than your last resolution is a promise you forgot you made.
 <!-- wisdom:end -->
 
 ### 👽 Equipment on board

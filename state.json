@@ -73,6 +73,7 @@
     "2026-12-28": {
       "banner": "built-in generator: deep space, code, crystals",
       "wisdom": {
+        "Fri": "A new year is a fine time to run `aws iam generate-credential-report`; every access key older than your last resolution is a promise you forgot you made.",
         "Mon": "A KMS key policy that grants `kms:*` to every role is a lock with the key taped to the door; split key admins from key users and alert on `ScheduleKeyDeletion`.",
         "Thu": "Year-end resolution worth keeping: the AWS root user gets hardware MFA, no access keys, and an alarm on every login; everything else is negotiable.",
         "Tue": "Interpolating `${{ github.event.issue.title }}` in a `run:` step lets strangers type into your shell; pass it through `env:` and quote the variable.",
